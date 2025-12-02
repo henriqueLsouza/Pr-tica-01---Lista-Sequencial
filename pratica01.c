@@ -90,10 +90,3 @@ int removeSeq (int pos, listaseq* ls) {
     ls -> tamAtual--;
     return dado;
 }
-
-
-int main()
-{
-  
-    return 0;
-}
