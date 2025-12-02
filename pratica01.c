@@ -61,7 +61,7 @@ Retorna 1 se a inserção funcionar e
 int insereSeq (int dado, int pos, listaseq* ls) {
     int i;
     
-    if (cheia(*lq) || (pos > ls -> tamAtual + 1) || (pos <= 0))
+    if (cheia(*ls) || (pos > ls -> tamAtual + 1) || (pos <= 0))
         return 0;
         
     for (i = ls -> tamAtual; i >= pos; i--) 
